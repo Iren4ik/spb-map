@@ -21,7 +21,17 @@
     "noUnusedParameters": true,
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
-    "noUncheckedSideEffectImports": true
+    "noUncheckedSideEffectImports": true,
+
+    /* Дополнительные настройки для Яндекс.Карт */
+    "types": [],
+    "esModuleInterop": true, // Улучшает совместимость модулей
+    "resolveJsonModule": true, // Поддержка JSON-модулей
+    "typeRoots": ["./node_modules/@types", "./node_modules/@yandex/ymaps3-types"], // Пути к типам
+    "paths": {
+      "ymaps3": ["./node_modules/@yandex/ymaps3-types"] // Алиас для типов
+    }
   },
-  "include": ["src"]
+  "include": ["src/**/*"], // Включаем все файлы в src
+  "exclude": ["node_modules"] // Исключаем node_modules
 }
